@@ -25,3 +25,24 @@ Capacitação em Cloud Computing e AWS pela Escola da Nuvem, com foco em certifi
 ## Contato
 
 [LinkedIn](https://www.linkedin.com/in/ibercson-alves/)
+
+
+## ImobConnect — telas do projeto
+
+Projeto próprio SaaS para corretores de imóveis, desenvolvido do zero com React/Vite, Node.js/Express, autenticação JWT e arquitetura multi-tenant. O repositório do sistema é privado por enquanto; as telas abaixo usam dados fictícios de demonstração.
+
+### Dashboard
+
+![ImobConnect — Dashboard](assets/imobconnect/02-dashboard.png)
+
+### Imóveis
+
+![ImobConnect — Imóveis](assets/imobconnect/04-imoveis.png)
+
+### Negociações
+
+![ImobConnect — Negociações](assets/imobconnect/06-negociacoes.png)
+
+### Landing page
+
+![ImobConnect — Landing page](assets/imobconnect/08-landing.png)
